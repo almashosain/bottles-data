@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "weight": "15g",
+    "usableFor": "Single use",
+    "suitableFor": "Cold drinks only",
+    "color": "Transparent Blue",
+    "image": "https://example.com/images/aquafina-500ml.png"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 35,
+    "weight": "25g",
+    "usableFor": "Single use",
+    "suitableFor": "Cold drinks only",
+    "color": "Transparent",
+    "image": "https://example.com/images/kinley-1l.png"
+  },
+  {
+    "id": 3,
+    "brand": "Mum",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "price": 25,
+    "weight": "20g",
+    "usableFor": "2–3 refills",
+    "suitableFor": "Cold drinks only",
+    "color": "Light Blue",
+    "image": "https://example.com/images/mum-750ml.png"
+  },
+  {
+    "id": 4,
+    "brand": "Evian",
+    "capacity": "1.5L",
+    "material": "Plastic",
+    "price": 120,
+    "weight": "30g",
+    "usableFor": "1 week (if refilled)",
+    "suitableFor": "Cold drinks only",
+    "color": "Crystal Clear",
+    "image": "https://example.com/images/evian-1.5l.png"
+  },
+  {
+    "id": 5,
+    "brand": "Fiji",
+    "capacity": "330ml",
+    "material": "Plastic",
+    "price": 150,
+    "weight": "18g",
+    "usableFor": "1–2 weeks (if carefully refilled)",
+    "suitableFor": "Cold drinks only",
+    "color": "Transparent with Blue Cap",
+    "image": "https://example.com/images/fiji-330ml.png"
+  }
+]
